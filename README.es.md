@@ -1,6 +1,6 @@
 # esfuerzo justo
 
-[![esfuerzo justo](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![esfuerzo justo](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-esforco-certo/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Esfuerzo justo es un kit gratuito para quienes usan Claude Code en proyectos y r
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-esforco-certo/
 
 ## Por qué
 
@@ -28,7 +28,7 @@ Max rindió menos que Xhigh y costó cerca de 3×. En otra prueba (diseño de ha
 ## Inicio rápido
 
 ```bash
-git clone https://github.com/linnoff88-dev/esforco-certo.git
+git clone https://github.com/linnoff88-dev/arckhe-esforco-certo.git
 cd esforco-certo
 python3 auditar.py ~/meu-projeto --home          # quién ejecuta qué modelo/esfuerzo, y qué está costando más de lo necesario
 cat politica/CLAUDE-esforco.md >> ~/meu-projeto/CLAUDE.md
@@ -52,7 +52,7 @@ cat politica/CLAUDE-esforco.md >> ~/meu-projeto/CLAUDE.md
 
 | # | Paso | Comando | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/esforco-certo.git` | 🧠 tú |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-esforco-certo.git` | 🧠 tú |
 | 2 | Auditar el proyecto | `python3 auditar.py <pasta> --home` | ⚙️ script |
 | 3 | Decidir el valor predeterminado a partir de las alertas | leer el informe; cambiar `model`/`effortLevel` manualmente | 🧠 tú |
 | 4 | Pegar la regla y los agentes | `cat politica/CLAUDE-esforco.md >> CLAUDE.md` · `cp agentes/*.md .claude/agents/` + `git commit` | 🧠 tú |

@@ -1,6 +1,6 @@
 # right effort
 
-[![right effort](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![right effort](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-esforco-certo/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Right effort is a free toolkit for people who use Claude Code in projects and bo
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-esforco-certo/
 
 ## Why
 
@@ -28,7 +28,7 @@ Max scored lower than Xhigh and cost about 3× as much. In another test (hardwar
 ## Quick start
 
 ```bash
-git clone https://github.com/linnoff88-dev/esforco-certo.git
+git clone https://github.com/linnoff88-dev/arckhe-esforco-certo.git
 cd esforco-certo
 python3 auditar.py ~/meu-projeto --home          # who runs on which model/effort, and what is expensive
 cat politica/CLAUDE-esforco.md >> ~/meu-projeto/CLAUDE.md
@@ -52,7 +52,7 @@ cat politica/CLAUDE-esforco.md >> ~/meu-projeto/CLAUDE.md
 
 | # | Step | Command | Who |
 |---|---|---|---|
-| 1 | Download the toolkit | `git clone https://github.com/linnoff88-dev/esforco-certo.git` | 🧠 you |
+| 1 | Download the toolkit | `git clone https://github.com/linnoff88-dev/arckhe-esforco-certo.git` | 🧠 you |
 | 2 | Audit the project | `python3 auditar.py <pasta> --home` | ⚙️ script |
 | 3 | Choose the default based on the alerts | read the report; manually change `model`/`effortLevel` | 🧠 you |
 | 4 | Add the rule and agents | `cat politica/CLAUDE-esforco.md >> CLAUDE.md` · `cp agentes/*.md .claude/agents/` + `git commit` | 🧠 you |
