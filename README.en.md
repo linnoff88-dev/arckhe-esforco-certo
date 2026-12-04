@@ -1,6 +1,6 @@
 # right effort
 
-[![right effort](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-esforco-certo/
+[![right effort](https://linnoff88-dev.github.io/arckhe-esforco-certo/guia/)](https://linnoff88-dev.github.io/arckhe-esforco-certo/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
