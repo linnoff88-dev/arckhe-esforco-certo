@@ -70,4 +70,4 @@ cat politica/CLAUDE-esforco.md >> ~/meu-projeto/CLAUDE.md
 - O custo do `ab.sh` é o que o Claude Code calcula pela tabela da API; na assinatura você paga em limite, não em dólar.
 - Números do Fable 5.2 e do Opus 5.5: testes da própria Anthropic, lidos em 09/11/2026.
 
-Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-esforco-certo
+Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-esforco-certo/
